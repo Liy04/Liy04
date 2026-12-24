@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="124" viewBox="0 0 780 124" role="img" aria-labelledby="title">
+  <title id="title">Screenshot to Layout JSON to HTML preview</title>
+  <style>
+    svg { --surface: #f2f7fc; --edge: #d8e4f0; --ink: #23476c; --wire: #4e7eac; --tile: #dfecfa; }
+    .frame { fill: var(--surface); stroke: var(--edge); }
+    .tile { fill: var(--tile); }
+    .line { fill: none; stroke: var(--wire); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    text { font: 570 25px system-ui, sans-serif; fill: var(--ink); text-anchor: middle; }
+    @media (prefers-color-scheme: dark) {
+      svg { --surface: #101e31; --edge: #2b425e; --ink: #c2ddff; --wire: #86b7e8; --tile: #1c3551; }
+    }
+  </style>
+  <rect class="frame" x=".5" y=".5" width="779" height="123" rx="13"/>
+  <path class="line" d="M162 43h194m-7-6 7 6-7 6m74-6h194m-7-6 7 6-7 6"/>
+
+  <g transform="translate(108 22)">
+    <rect class="tile" width="42" height="42" rx="9"/>
+    <path class="line" d="M10 12h22v18H10zm2 15 6-6 4 4 3-3 5 5m-4-10h1"/>
+    <text x="21" y="76">Screenshot</text>
+  </g>
+  <g transform="translate(369 22)">
+    <rect class="tile" width="42" height="42" rx="9"/>
+    <path class="line" d="M17 12h-2c-2 0-2 1-2 3v2c0 2-1 4-3 4 2 0 3 2 3 4v2c0 2 0 3 2 3h2m8-18h2c2 0 2 1 2 3v2c0 2 1 4 3 4-2 0-3 2-3 4v2c0 2 0 3-2 3h-2"/>
+    <text x="21" y="76">Layout JSON</text>
+  </g>
+  <g transform="translate(630 22)">
+    <rect class="tile" width="42" height="42" rx="9"/>
+    <path class="line" d="M10 12h22v18H10zm0 5h22m-17 5h11m-11 4h6"/>
+    <text x="21" y="76">HTML preview</text>
+  </g>
+</svg>

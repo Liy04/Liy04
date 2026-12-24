@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="304" viewBox="0 0 880 304" role="img" aria-labelledby="title description">
+  <title id="title">Liy04</title>
+  <desc id="description">Java Backend Developer and AI Application Developer. A data flow connects Spring Boot, a Python worker, layout JSON, and an HTML preview.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="0.5">
+      <stop stop-color="#0c1729"/>
+      <stop offset="1" stop-color="#10243b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#20898c" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#20898c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#74b6eb" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="880" height="304" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .name { font: 680 98px system-ui, sans-serif; letter-spacing: -3px; fill: #f1f7ff; }
+    .role { font: 510 29px system-ui, sans-serif; letter-spacing: -.3px; }
+    .caption { font: 500 14px ui-monospace, Consolas, monospace; fill: #a7bbd0; }
+    .node { font: 600 14px system-ui, sans-serif; fill: #d9eaff; }
+    .tile { fill: #12253b; stroke: #395777; }
+    .icon { fill: none; stroke: #a3caff; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .route { fill: none; stroke: #5984a7; stroke-width: 1.5; }
+    .pulse { fill: none; stroke: #7ae9c1; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 5 84; animation: flow 3.4s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -89; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="880" height="304" fill="url(#surface)"/>
+    <ellipse cx="695" cy="139" rx="365" ry="240" fill="url(#glow)"/>
+    <path d="M448 0H880v304H448z" fill="url(#grid)"/>
+    <path d="M448 0v304" stroke="#2b4563"/>
+    <path d="M0 258h35l18 18h373l22-22" fill="none" stroke="#63a9e8" stroke-opacity=".17"/>
+    <path d="M859 29h-15m15 0v15m0 231h-15m15 0v-15M470 29h15m-15 0v15m0 231h15m-15 0v-15" fill="none" stroke="#416480"/>
+
+    <g transform="translate(53 42)" fill="none" stroke="#79e8c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 0H0v23h9m19-23h9v23h-9M10 16l8-9 8 7"/>
+      <circle cx="10" cy="16" r="2.4" fill="#79e8c2" stroke="none"/>
+      <circle cx="18" cy="7" r="2.4" fill="#79e8c2" stroke="none"/>
+      <circle cx="26" cy="14" r="2.4" fill="#79e8c2" stroke="none"/>
+    </g>
+    <text class="name" x="48" y="151">Liy04</text>
+    <text class="role" x="54" y="207" fill="#c3ddff">Java Backend Developer</text>
+    <text class="role" x="54" y="244" fill="#79e8c2">AI Application Developer</text>
+
+    <text class="caption" x="500" y="55">Screenshot to HTML</text>
+
+    <path class="route" d="M649 109h38m74 28v45m-74 28h-38"/>
+    <path class="route" d="m677 105 4 4-4 4m80 59 4 4 4-4m-106 34-4 4 4 4"/>
+    <path class="pulse" d="M649 109h34"/>
+    <path class="pulse" d="M761 137v41" style="animation-delay: -.9s"/>
+    <path class="pulse" d="M687 210h-34" style="animation-delay: -1.8s"/>
+
+    <g transform="translate(500 81)">
+      <rect class="tile" width="149" height="56" rx="9"/>
+      <path class="icon" d="M15 20h15v6H15zm0 10h15v6H15zm3-7h1m-1 10h1"/>
+      <text class="node" x="37" y="34">Spring Boot</text>
+    </g>
+    <g transform="translate(687 81)">
+      <rect class="tile" width="149" height="56" rx="9"/>
+      <path class="icon" d="M17 23h12v10H17zm2-3v3m8-3v3m-8 10v3m8-3v3m-13-10h3m-3 4h3m12-4h3m-3 4h3"/>
+      <text class="node" x="37" y="34">Python worker</text>
+    </g>
+    <g transform="translate(687 182)">
+      <rect class="tile" width="149" height="56" rx="9"/>
+      <path class="icon" d="M20 20h-2c-2 0-2 2-2 4v1c0 2-1 3-2 3 1 0 2 1 2 3v1c0 2 0 4 2 4h2m6-16h2c2 0 2 2 2 4v1c0 2 1 3 2 3-1 0-2 1-2 3v1c0 2 0 4-2 4h-2"/>
+      <text class="node" x="37" y="34">Layout JSON</text>
+    </g>
+    <g transform="translate(500 182)">
+      <rect class="tile" width="149" height="56" rx="9"/>
+      <path class="icon" d="M15 21h16v14H15zm0 4h16m-12 4h8m-8 3h5"/>
+      <text class="node" x="37" y="34">HTML preview</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="879" height="303" rx="17.5" fill="none" stroke="#325173"/>
+</svg>

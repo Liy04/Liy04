@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="46" viewBox="0 0 610 46" role="img" aria-labelledby="title">
+  <title id="title">Building Java backend services. Turning screenshots into web pages. Exploring RAG and AI agents.</title>
+  <defs>
+    <clipPath id="clip-java"><rect class="sweep java" x="-449.5" width="449.5" height="46"/></clipPath>
+    <clipPath id="clip-pages"><rect class="sweep pages" x="-507.5" width="507.5" height="46"/></clipPath>
+    <clipPath id="clip-rag"><rect class="sweep rag" x="-406" width="406" height="46"/></clipPath>
+  </defs>
+  <style>
+    svg { --ink: #294e73; --accent: #11695d; }
+    text { font: 500 24px ui-monospace, Consolas, monospace; fill: var(--ink); }
+    .prompt { font-size: 31px; fill: var(--accent); }
+    .java { --delay: -2.2s; --letters: 31; --length: 449.5px; }
+    .pages { --delay: -14.2s; --letters: 35; --length: 507.5px; }
+    .rag { --delay: -8.2s; --letters: 28; --length: 406px; }
+    .line { animation: active 18s var(--delay) infinite; opacity: 0; }
+    .sweep, .caret { animation: type 18s var(--delay) infinite; }
+    .caret { fill: var(--accent); }
+    .fallback { display: none; }
+    @keyframes active {
+      0%, 32% { opacity: 1; }
+      32.01%, 100% { opacity: 0; }
+    }
+    @keyframes type {
+      0% { transform: translateX(0); animation-timing-function: steps(var(--letters), end); }
+      11%, 26% { transform: translateX(var(--length)); }
+      26.01% { transform: translateX(var(--length)); animation-timing-function: steps(var(--letters), end); }
+      32%, 100% { transform: translateX(0); }
+    }
+    @media (prefers-color-scheme: dark) { svg { --ink: #b7d4fa; --accent: #79e8c2; } }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .sweep, .caret { animation: none; }
+      .line { display: none; }
+      .fallback { display: inline; }
+    }
+  </style>
+  <text class="prompt" x="3" y="31">›</text>
+  <g transform="translate(32 0)">
+    <g class="line java">
+      <text y="31" textLength="449.5" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-java)">Building Java backend services.</text>
+      <rect class="caret java" x="4" y="11" width="2" height="23" rx="1"/>
+    </g>
+    <g class="line pages">
+      <text y="31" textLength="507.5" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-pages)">Turning screenshots into web pages.</text>
+      <rect class="caret pages" x="4" y="11" width="2" height="23" rx="1"/>
+    </g>
+    <g class="line rag">
+      <text y="31" textLength="406" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-rag)">Exploring RAG and AI agents.</text>
+      <rect class="caret rag" x="4" y="11" width="2" height="23" rx="1"/>
+    </g>
+    <text class="fallback" y="31">Building Java backend services.</text>
+  </g>
+</svg>

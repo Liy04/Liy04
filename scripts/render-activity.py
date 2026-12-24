@@ -68,7 +68,7 @@ def stats_svg(counts, palette):
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="780" height="134" viewBox="0 0 780 134" role="img" aria-labelledby="title description">
   <title id="title">GitHub public activity</title>
-  <desc id="description">{counts[0]:,} owned public repositories, {counts[1]:,} stars on those repositories, and {counts[2]:,} pull requests opened in public repositories.</desc>
+  <desc id="description">Public totals for owned repositories ({counts[0]:,}), stars on those repositories ({counts[1]:,}), and pull requests opened ({counts[2]:,}).</desc>
   <style>
     .value {{ font-family: ui-monospace, Consolas, monospace; font-weight: 600; }}
     .label {{ font: 500 23px system-ui, sans-serif; fill: {palette['text']}; }}
