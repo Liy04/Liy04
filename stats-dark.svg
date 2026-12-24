@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="134" viewBox="0 0 780 134" role="img" aria-labelledby="title description">
+  <title id="title">GitHub public activity</title>
+  <desc id="description">3 owned public repositories, 0 stars on those repositories, and 1 pull requests opened in public repositories.</desc>
+  <style>
+    .value { font-family: ui-monospace, Consolas, monospace; font-weight: 600; }
+    .label { font: 500 23px system-ui, sans-serif; fill: #a7bbd0; }
+  </style>
+  <rect x="0.5" y="0.5" width="779" height="133" rx="14" fill="#101d30" stroke="#28415e"/>
+  <path d="M258 27v80m258-80v80" stroke="#28415e"/>
+  <g transform="translate(30 0)">
+    <text class="value" x="0" y="67" fill="#a7ccff" font-size="48">3</text>
+    <text class="label" x="0" y="106">Public repos</text>
+  </g>
+  <g transform="translate(288 0)">
+    <text class="value" x="0" y="67" fill="#79e8c2" font-size="48">0</text>
+    <text class="label" x="0" y="106">Stars received</text>
+  </g>
+  <g transform="translate(546 0)">
+    <text class="value" x="0" y="67" fill="#a7ccff" font-size="48">1</text>
+    <text class="label" x="0" y="106">Public PRs</text>
+  </g>
+</svg>
