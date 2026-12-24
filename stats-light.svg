@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="134" viewBox="0 0 780 134" role="img" aria-labelledby="title description">
   <title id="title">GitHub public activity</title>
-  <desc id="description">3 owned public repositories, 0 stars on those repositories, and 1 pull requests opened in public repositories.</desc>
+  <desc id="description">Public totals for owned repositories (3), stars on those repositories (0), and pull requests opened (1).</desc>
   <style>
     .value { font-family: ui-monospace, Consolas, monospace; font-weight: 600; }
     .label { font: 500 23px system-ui, sans-serif; fill: #355470; }
